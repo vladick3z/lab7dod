@@ -1,0 +1,11 @@
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\bin\Debug\lab7dod.exe.config
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\bin\Debug\lab7dod.exe
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\bin\Debug\lab7dod.pdb
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.csproj.AssemblyReference.cache
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.Form1.resources
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.Properties.Resources.resources
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.csproj.GenerateResource.cache
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.csproj.CoreCompileInputs.cache
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.exe
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.pdb
+C:\унік 3\Крос-платформне програмування\lab7dod\lab7dod\obj\Debug\lab7dod.exe.config
